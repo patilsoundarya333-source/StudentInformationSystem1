@@ -1,0 +1,21 @@
+Student Information System Documentation
+
+1. Description:
+This system manages student records.
+
+2. Modules:
+- Student class (data)
+- StudentManager (logic)
+- ValidationUtils (validation)
+- Main system (menu)
+
+3. Functions:
+- Add
+- View
+- Search
+- Update
+- Delete
+
+4. Validation:
+- Age must be positive
+- Grade between 0–100
